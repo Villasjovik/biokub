@@ -1,0 +1,9 @@
+{
+  "svgPath": "biokub.svg",
+  "svgFilename": "biokub.svg",
+  "brandColor": "#ffffff",
+  "tone": "neutral",
+  "motion": "float-spin",
+  "rotateSpeed": 0.3,
+  "source": "https://biokub.se/wp-content/uploads/2025/02/logga-375-2048x288.webp"
+}
